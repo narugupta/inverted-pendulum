@@ -1,0 +1,86 @@
+# -----------------------------
+# Python cache & build files
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.egg-info/
+build/
+dist/
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+venv/
+.env/
+.envrc/
+*.env
+
+# -----------------------------
+# Checkpoint / model weights
+# -----------------------------
+*.pt
+*.pth
+*.ckpt
+models/
+checkpoints/
+
+# -----------------------------
+# Large datasets
+# -----------------------------
+data/
+datasets/
+*.npy
+*.npz
+*.csv
+*.h5
+
+# -----------------------------
+# Logs & debug files
+# -----------------------------
+*.log
+*.out
+*.err
+*.tmp
+
+# -----------------------------
+# Jupyter & notebooks
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------------------
+# IDE/editor-specific ignores
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Arduino
+# -----------------------------
+*.hex
+*.elf
+
+# -----------------------------
+# Images, assets (optional)
+# comment out if you want to keep assets
+# -----------------------------
+# assets/
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.sqlite
+*.db
+*.lock

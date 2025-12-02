@@ -1,0 +1,5 @@
+numpy
+torch
+pyserial
+matplotlib
+tqdm
